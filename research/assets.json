@@ -268,5 +268,25 @@
     "url": "https://stavoklima.cz/wp-content/uploads/2023/08/Li-Elektroworld-4.jpg",
     "file": "project-li.jpg",
     "bytes": 185020
+  },
+  {
+    "id": "arcus-revolving-ikea",
+    "url": "https://stavoklima.cz/wp-content/uploads/2023/09/Arcus-Ikea-Zlicin.jpg",
+    "file": "arcus-revolving-ikea.jpg",
+    "kind": "manufacturer-project-photograph"
+  },
+  {
+    "id": "li-os",
+    "url": "https://stavoklima.cz/wp-content/uploads/2024/01/Li_LiEC_2024_An-1.pdf#page=13",
+    "file": "li-os.jpg",
+    "kind": "manufacturer-catalogue-illustration",
+    "model": "OS with frame"
+  },
+  {
+    "id": "li-dp",
+    "url": "https://stavoklima.cz/wp-content/uploads/2024/01/Li_LiEC_2024_An-1.pdf#page=14",
+    "file": "li-dp.jpg",
+    "kind": "manufacturer-catalogue-illustration",
+    "model": "DP"
   }
 ]

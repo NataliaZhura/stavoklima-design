@@ -772,5 +772,58 @@
         "file": "ru-acoustic-enclosures.jpg"
       }
     ]
+  },
+  "li-os": {
+    "variants": [
+      {
+        "file": "li-os-w480.jpg",
+        "width": 480,
+        "height": 283
+      },
+      {
+        "file": "li-os.jpg",
+        "width": 712,
+        "height": 420
+      }
+    ],
+    "width": 712,
+    "height": 420
+  },
+  "li-dp": {
+    "variants": [
+      {
+        "file": "li-dp-w480.jpg",
+        "width": 480,
+        "height": 280
+      },
+      {
+        "file": "li-dp.jpg",
+        "width": 720,
+        "height": 420
+      }
+    ],
+    "width": 720,
+    "height": 420
+  },
+  "arcus-revolving-ikea": {
+    "variants": [
+      {
+        "file": "arcus-revolving-ikea-w480.jpg",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "file": "arcus-revolving-ikea-w800.jpg",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "arcus-revolving-ikea.jpg",
+        "width": 1500,
+        "height": 1000
+      }
+    ],
+    "width": 1500,
+    "height": 1000
   }
 }

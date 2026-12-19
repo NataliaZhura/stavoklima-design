@@ -12,6 +12,20 @@
     "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Nucleo_EN.pdf"
   },
   {
+    "id": "li-carousel",
+    "name": "Li Carousel",
+    "group": "design",
+    "img": "li-carousel",
+    "desc": "Специальная завеса для карусельных дверей с воздуховодом, адаптированным к радиусу двери.",
+    "src": "li-carousel",
+    "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2023/12/Li_Carousel_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li-2-Carousel_EN.pdf",
+    "manufacturerGroup": "comfort",
+    "catalogueGroup": "design"
+  },
+  {
     "id": "tubex",
     "name": "Tubex",
     "group": "design",
@@ -164,6 +178,34 @@
     "src": "ru-li-tft",
     "original": "http://stavoklima.ru/li-tft",
     "official": "http://stavoklima.ru/li-tft"
+  },
+  {
+    "id": "li-os",
+    "name": "Li OS",
+    "group": "recessed",
+    "img": "li-os",
+    "desc": "Завеса Li для скрытого монтажа в исполнении OS с декоративной рамкой.",
+    "src": "li-recessed",
+    "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/Li_LiEC_2024_An-1.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li-III-OSDP_EN.pdf",
+    "manufacturerGroup": "comfort",
+    "catalogueGroup": "recessed"
+  },
+  {
+    "id": "li-dp",
+    "name": "Li DP",
+    "group": "recessed",
+    "img": "li-dp",
+    "desc": "Полностью встраиваемая завеса Li с адаптерами для подвесного потолка.",
+    "src": "li-recessed",
+    "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/Li_LiEC_2024_An-1.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li-III-OSDP_EN.pdf",
+    "manufacturerGroup": "comfort",
+    "catalogueGroup": "recessed"
   },
   {
     "id": "econ-c",
