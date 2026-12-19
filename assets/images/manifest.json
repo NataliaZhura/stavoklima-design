@@ -1,0 +1,776 @@
+{
+  "li-dx": {
+    "height": 576,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 270,
+        "width": 480,
+        "file": "li-dx-w480.jpg"
+      },
+      {
+        "height": 450,
+        "width": 800,
+        "file": "li-dx-w800.jpg"
+      },
+      {
+        "height": 576,
+        "width": 1024,
+        "file": "li-dx.jpg"
+      }
+    ]
+  },
+  "li-3": {
+    "height": 582,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 273,
+        "width": 480,
+        "file": "li-3-w480.jpg"
+      },
+      {
+        "height": 455,
+        "width": 800,
+        "file": "li-3-w800.jpg"
+      },
+      {
+        "height": 582,
+        "width": 1024,
+        "file": "li-3.jpg"
+      }
+    ]
+  },
+  "li-recessed": {
+    "height": 647,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "li-recessed-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "li-recessed-w800.jpg"
+      },
+      {
+        "height": 647,
+        "width": 1024,
+        "file": "li-recessed.jpg"
+      }
+    ]
+  },
+  "ru-arcus-x": {
+    "height": 413,
+    "width": 620,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "ru-arcus-x-w480.jpg"
+      },
+      {
+        "height": 413,
+        "width": 620,
+        "file": "ru-arcus-x.jpg"
+      }
+    ]
+  },
+  "project-arcus": {
+    "height": 1000,
+    "width": 1500,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "project-arcus-w480.jpg"
+      },
+      {
+        "height": 533,
+        "width": 800,
+        "file": "project-arcus-w800.jpg"
+      },
+      {
+        "height": 1000,
+        "width": 1500,
+        "file": "project-arcus.jpg"
+      }
+    ]
+  },
+  "ru-tubex-xl": {
+    "height": 450,
+    "width": 287,
+    "variants": [
+      {
+        "height": 450,
+        "width": 287,
+        "file": "ru-tubex-xl.jpg"
+      }
+    ]
+  },
+  "ru-zvukoizolyatsionnyye-steny": {
+    "height": 435,
+    "width": 580,
+    "variants": [
+      {
+        "height": 360,
+        "width": 480,
+        "file": "ru-zvukoizolyatsionnyye-steny-w480.jpg"
+      },
+      {
+        "height": 435,
+        "width": 580,
+        "file": "ru-zvukoizolyatsionnyye-steny.jpg"
+      }
+    ]
+  },
+  "ru-maxheat": {
+    "height": 225,
+    "width": 580,
+    "variants": [
+      {
+        "height": 186,
+        "width": 480,
+        "file": "ru-maxheat-w480.jpg"
+      },
+      {
+        "height": 225,
+        "width": 580,
+        "file": "ru-maxheat.jpg"
+      }
+    ]
+  },
+  "ru-li-dualflow": {
+    "height": 240,
+    "width": 360,
+    "variants": [
+      {
+        "height": 240,
+        "width": 360,
+        "file": "ru-li-dualflow.jpg"
+      }
+    ]
+  },
+  "arcus": {
+    "height": 1024,
+    "width": 582,
+    "variants": [
+      {
+        "height": 845,
+        "width": 480,
+        "file": "arcus-w480.jpg"
+      },
+      {
+        "height": 1024,
+        "width": 582,
+        "file": "arcus.jpg"
+      }
+    ]
+  },
+  "li-light": {
+    "height": 647,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "li-light-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "li-light-w800.jpg"
+      },
+      {
+        "height": 647,
+        "width": 1024,
+        "file": "li-light.jpg"
+      }
+    ]
+  },
+  "project-compact": {
+    "height": 1124,
+    "width": 1500,
+    "variants": [
+      {
+        "height": 360,
+        "width": 480,
+        "file": "project-compact-w480.jpg"
+      },
+      {
+        "height": 599,
+        "width": 800,
+        "file": "project-compact-w800.jpg"
+      },
+      {
+        "height": 1124,
+        "width": 1500,
+        "file": "project-compact.jpg"
+      }
+    ]
+  },
+  "ru-li-mini": {
+    "height": 232,
+    "width": 475,
+    "variants": [
+      {
+        "height": 232,
+        "width": 475,
+        "file": "ru-li-mini.jpg"
+      }
+    ]
+  },
+  "project-design": {
+    "height": 683,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "project-design-w480.jpg"
+      },
+      {
+        "height": 534,
+        "width": 800,
+        "file": "project-design-w800.jpg"
+      },
+      {
+        "height": 683,
+        "width": 1024,
+        "file": "project-design.jpg"
+      }
+    ]
+  },
+  "ru-li-silent": {
+    "height": 433,
+    "width": 580,
+    "variants": [
+      {
+        "height": 358,
+        "width": 480,
+        "file": "ru-li-silent-w480.jpg"
+      },
+      {
+        "height": 433,
+        "width": 580,
+        "file": "ru-li-silent.jpg"
+      }
+    ]
+  },
+  "ru-acoustic-louvres": {
+    "height": 465,
+    "width": 620,
+    "variants": [
+      {
+        "height": 360,
+        "width": 480,
+        "file": "ru-acoustic-louvres-w480.jpg"
+      },
+      {
+        "height": 465,
+        "width": 620,
+        "file": "ru-acoustic-louvres.jpg"
+      }
+    ]
+  },
+  "project-nucleo": {
+    "height": 1000,
+    "width": 1500,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "project-nucleo-w480.jpg"
+      },
+      {
+        "height": 533,
+        "width": 800,
+        "file": "project-nucleo-w800.jpg"
+      },
+      {
+        "height": 1000,
+        "width": 1500,
+        "file": "project-nucleo.jpg"
+      }
+    ]
+  },
+  "ru-axi": {
+    "height": 465,
+    "width": 620,
+    "variants": [
+      {
+        "height": 360,
+        "width": 480,
+        "file": "ru-axi-w480.jpg"
+      },
+      {
+        "height": 465,
+        "width": 620,
+        "file": "ru-axi.jpg"
+      }
+    ]
+  },
+  "ru-nucleo-3000": {
+    "height": 316,
+    "width": 580,
+    "variants": [
+      {
+        "height": 262,
+        "width": 480,
+        "file": "ru-nucleo-3000-w480.jpg"
+      },
+      {
+        "height": 316,
+        "width": 580,
+        "file": "ru-nucleo-3000.jpg"
+      }
+    ]
+  },
+  "ru-noise-silencers": {
+    "height": 362,
+    "width": 580,
+    "variants": [
+      {
+        "height": 300,
+        "width": 480,
+        "file": "ru-noise-silencers-w480.jpg"
+      },
+      {
+        "height": 362,
+        "width": 580,
+        "file": "ru-noise-silencers.jpg"
+      }
+    ]
+  },
+  "axi-sc": {
+    "height": 646,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "axi-sc-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "axi-sc-w800.jpg"
+      },
+      {
+        "height": 646,
+        "width": 1024,
+        "file": "axi-sc.jpg"
+      }
+    ]
+  },
+  "li-carousel": {
+    "height": 647,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "li-carousel-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "li-carousel-w800.jpg"
+      },
+      {
+        "height": 647,
+        "width": 1024,
+        "file": "li-carousel.jpg"
+      }
+    ]
+  },
+  "compact": {
+    "height": 1024,
+    "width": 582,
+    "variants": [
+      {
+        "height": 845,
+        "width": 480,
+        "file": "compact-w480.jpg"
+      },
+      {
+        "height": 1024,
+        "width": 582,
+        "file": "compact.jpg"
+      }
+    ]
+  },
+  "project-tubex": {
+    "height": 1000,
+    "width": 1500,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "project-tubex-w480.jpg"
+      },
+      {
+        "height": 533,
+        "width": 800,
+        "file": "project-tubex-w800.jpg"
+      },
+      {
+        "height": 1000,
+        "width": 1500,
+        "file": "project-tubex.jpg"
+      }
+    ]
+  },
+  "axi-sc-xx5": {
+    "height": 646,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "axi-sc-xx5-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "axi-sc-xx5-w800.jpg"
+      },
+      {
+        "height": 646,
+        "width": 1024,
+        "file": "axi-sc-xx5.jpg"
+      }
+    ]
+  },
+  "ru-tekhnologicheskiye-konteynery": {
+    "height": 308,
+    "width": 412,
+    "variants": [
+      {
+        "height": 308,
+        "width": 412,
+        "file": "ru-tekhnologicheskiye-konteynery.jpg"
+      }
+    ]
+  },
+  "ru-magnum": {
+    "height": 413,
+    "width": 620,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "ru-magnum-w480.jpg"
+      },
+      {
+        "height": 413,
+        "width": 620,
+        "file": "ru-magnum.jpg"
+      }
+    ]
+  },
+  "nucleo": {
+    "height": 646,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "nucleo-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "nucleo-w800.jpg"
+      },
+      {
+        "height": 646,
+        "width": 1024,
+        "file": "nucleo.jpg"
+      }
+    ]
+  },
+  "project-generali": {
+    "height": 1124,
+    "width": 1500,
+    "variants": [
+      {
+        "height": 360,
+        "width": 480,
+        "file": "project-generali-w480.jpg"
+      },
+      {
+        "height": 599,
+        "width": 800,
+        "file": "project-generali-w800.jpg"
+      },
+      {
+        "height": 1124,
+        "width": 1500,
+        "file": "project-generali.jpg"
+      }
+    ]
+  },
+  "ru-econ-c-mini": {
+    "height": 232,
+    "width": 475,
+    "variants": [
+      {
+        "height": 232,
+        "width": 475,
+        "file": "ru-econ-c-mini.jpg"
+      }
+    ]
+  },
+  "econ-c": {
+    "height": 647,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "econ-c-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "econ-c-w800.jpg"
+      },
+      {
+        "height": 647,
+        "width": 1024,
+        "file": "econ-c.jpg"
+      }
+    ]
+  },
+  "tubex": {
+    "height": 1024,
+    "width": 647,
+    "variants": [
+      {
+        "height": 760,
+        "width": 480,
+        "file": "tubex-w480.jpg"
+      },
+      {
+        "height": 1024,
+        "width": 647,
+        "file": "tubex.jpg"
+      }
+    ]
+  },
+  "project-compact-2": {
+    "height": 1000,
+    "width": 1500,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "project-compact-2-w480.jpg"
+      },
+      {
+        "height": 533,
+        "width": 800,
+        "file": "project-compact-2-w800.jpg"
+      },
+      {
+        "height": 1000,
+        "width": 1500,
+        "file": "project-compact-2.jpg"
+      }
+    ]
+  },
+  "ru-warmex": {
+    "height": 357,
+    "width": 475,
+    "variants": [
+      {
+        "height": 357,
+        "width": 475,
+        "file": "ru-warmex.jpg"
+      }
+    ]
+  },
+  "project-li": {
+    "height": 1280,
+    "width": 1920,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "project-li-w480.jpg"
+      },
+      {
+        "height": 533,
+        "width": 800,
+        "file": "project-li-w800.jpg"
+      },
+      {
+        "height": 1280,
+        "width": 1920,
+        "file": "project-li.jpg"
+      }
+    ]
+  },
+  "li": {
+    "height": 675,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 316,
+        "width": 480,
+        "file": "li-w480.jpg"
+      },
+      {
+        "height": 527,
+        "width": 800,
+        "file": "li-w800.jpg"
+      },
+      {
+        "height": 675,
+        "width": 1024,
+        "file": "li.jpg"
+      }
+    ]
+  },
+  "li-combi": {
+    "height": 647,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "li-combi-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "li-combi-w800.jpg"
+      },
+      {
+        "height": 647,
+        "width": 1024,
+        "file": "li-combi.jpg"
+      }
+    ]
+  },
+  "project-carousel": {
+    "height": 1000,
+    "width": 1500,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "project-carousel-w480.jpg"
+      },
+      {
+        "height": 533,
+        "width": 800,
+        "file": "project-carousel-w800.jpg"
+      },
+      {
+        "height": 1000,
+        "width": 1500,
+        "file": "project-carousel.jpg"
+      }
+    ]
+  },
+  "ru-li-ec": {
+    "height": 533,
+    "width": 800,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "ru-li-ec-w480.jpg"
+      },
+      {
+        "height": 533,
+        "width": 800,
+        "file": "ru-li-ec.jpg"
+      }
+    ]
+  },
+  "ru-compact-400": {
+    "height": 413,
+    "width": 620,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "ru-compact-400-w480.jpg"
+      },
+      {
+        "height": 413,
+        "width": 620,
+        "file": "ru-compact-400.jpg"
+      }
+    ]
+  },
+  "ru-nevada": {
+    "height": 413,
+    "width": 620,
+    "variants": [
+      {
+        "height": 320,
+        "width": 480,
+        "file": "ru-nevada-w480.jpg"
+      },
+      {
+        "height": 413,
+        "width": 620,
+        "file": "ru-nevada.jpg"
+      }
+    ]
+  },
+  "ru-li-tft": {
+    "height": 172,
+    "width": 360,
+    "variants": [
+      {
+        "height": 172,
+        "width": 360,
+        "file": "ru-li-tft.jpg"
+      }
+    ]
+  },
+  "easy": {
+    "height": 647,
+    "width": 1024,
+    "variants": [
+      {
+        "height": 303,
+        "width": 480,
+        "file": "easy-w480.jpg"
+      },
+      {
+        "height": 505,
+        "width": 800,
+        "file": "easy-w800.jpg"
+      },
+      {
+        "height": 647,
+        "width": 1024,
+        "file": "easy.jpg"
+      }
+    ]
+  },
+  "ru-acoustic-enclosures": {
+    "height": 465,
+    "width": 620,
+    "variants": [
+      {
+        "height": 360,
+        "width": 480,
+        "file": "ru-acoustic-enclosures-w480.jpg"
+      },
+      {
+        "height": 465,
+        "width": 620,
+        "file": "ru-acoustic-enclosures.jpg"
+      }
+    ]
+  }
+}

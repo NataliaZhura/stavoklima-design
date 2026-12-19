@@ -1,0 +1,282 @@
+[
+  {
+    "id": "nucleo-3000",
+    "name": "Nucleo 3000",
+    "group": "design",
+    "img": "nucleo",
+    "desc": "Горизонтальная завеса с округлым корпусом для архитектурных входных групп.",
+    "src": "nucleo",
+    "original": "http://stavoklima.ru/nucleo-3000",
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/nucleo/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Nucleo_3000_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Nucleo_EN.pdf"
+  },
+  {
+    "id": "tubex",
+    "name": "Tubex",
+    "group": "design",
+    "img": "tubex",
+    "desc": "Вертикальная завеса с округлым корпусом и скрытым подключением коммуникаций.",
+    "src": "tubex",
+    "original": "http://stavoklima.ru/tubex",
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Tubex_TubexXL_An_2020.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Tubex-XL_EN.pdf"
+  },
+  {
+    "id": "arcus",
+    "name": "Arcus",
+    "group": "design",
+    "img": "arcus",
+    "desc": "Вертикальная завеса для автоматических и вращающихся дверей.",
+    "src": "arcus",
+    "original": "http://stavoklima.ru/arcus",
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Arcus_ArcusX_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Arcus_EN.pdf"
+  },
+  {
+    "id": "compact-400",
+    "name": "Compact 400",
+    "group": "design",
+    "img": "compact",
+    "desc": "Цилиндрическая завеса для установки с одной или двух сторон входа.",
+    "src": "compact",
+    "original": "http://stavoklima.ru/compact-400",
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/compact/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Compact_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Compact_EN.pdf"
+  },
+  {
+    "id": "arcus-x",
+    "name": "Arcus-X",
+    "group": "design",
+    "img": "ru-arcus-x",
+    "desc": "Дизайнерская завеса в пространстве современной входной группы.",
+    "src": "arcus",
+    "original": "http://stavoklima.ru/arcus-x",
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Arcus_ArcusX_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Arcus_EN.pdf"
+  },
+  {
+    "id": "tubex-xl",
+    "name": "Tubex XL",
+    "group": "design",
+    "img": "ru-tubex-xl",
+    "desc": "Вертикальная модель семейства Tubex для более широких входов.",
+    "src": "tubex",
+    "original": "http://stavoklima.ru/tubex-xl",
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Tubex_TubexXL_An_2020.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Tubex-XL_EN.pdf"
+  },
+  {
+    "id": "magnum",
+    "name": "Magnum",
+    "group": "design",
+    "img": "ru-magnum",
+    "desc": "Дизайнерская серия из российского каталога STAVOKLIMA.",
+    "src": "ru-magnum",
+    "original": "http://stavoklima.ru/magnum",
+    "official": "http://stavoklima.ru/magnum"
+  },
+  {
+    "id": "li",
+    "name": "Li",
+    "group": "standard",
+    "img": "li",
+    "desc": "Горизонтальная воздушная завеса для магазинов и общественных пространств.",
+    "src": "li",
+    "original": "http://stavoklima.ru/li",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-air-curtain/?lang=en"
+  },
+  {
+    "id": "li-light",
+    "name": "Li Light",
+    "group": "standard",
+    "img": "li-light",
+    "desc": "Компактная горизонтальная завеса для коммерческих интерьеров.",
+    "src": "li-light",
+    "original": "http://stavoklima.ru/li-light",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-light/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2023/12/Li_Light_facelift_An.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li_Light_EN.pdf"
+  },
+  {
+    "id": "easy",
+    "name": "EASY",
+    "group": "standard",
+    "img": "easy",
+    "desc": "Базовая серия для входов в небольшие коммерческие помещения.",
+    "src": "easy",
+    "original": "http://stavoklima.ru/easy",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/EASY_A4_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_EASY_EN.pdf"
+  },
+  {
+    "id": "li-mini",
+    "name": "Li Mini",
+    "group": "standard",
+    "img": "ru-li-mini",
+    "desc": "Завеса для настенного или потолочного монтажа над входом.",
+    "src": "ru-li-mini",
+    "original": "http://stavoklima.ru/li-mini",
+    "official": "http://stavoklima.ru/li-mini"
+  },
+  {
+    "id": "li-ec",
+    "name": "Li EC",
+    "group": "standard",
+    "img": "ru-li-ec",
+    "desc": "Серия Li с EC-вентиляторами из исходного российского каталога.",
+    "src": "ru-li-ec",
+    "original": "http://stavoklima.ru/li-ec",
+    "official": "http://stavoklima.ru/li-ec"
+  },
+  {
+    "id": "li-silent",
+    "name": "Li Silent",
+    "group": "standard",
+    "img": "ru-li-silent",
+    "desc": "Модель Li Silent из российского каталога воздушных завес.",
+    "src": "ru-li-silent",
+    "original": "http://stavoklima.ru/li-silent",
+    "official": "http://stavoklima.ru/li-silent"
+  },
+  {
+    "id": "li-dualflow",
+    "name": "Li Dualflow",
+    "group": "standard",
+    "img": "ru-li-dualflow",
+    "desc": "Воздушная завеса с двумя отдельными потоками воздуха.",
+    "src": "ru-li-dualflow",
+    "original": "http://stavoklima.ru/li-dualflow",
+    "official": "http://stavoklima.ru/li-dualflow"
+  },
+  {
+    "id": "li-tft",
+    "name": "Li TFT",
+    "group": "standard",
+    "img": "ru-li-tft",
+    "desc": "Воздушная завеса с интегрированным медиаэкраном.",
+    "src": "ru-li-tft",
+    "original": "http://stavoklima.ru/li-tft",
+    "official": "http://stavoklima.ru/li-tft"
+  },
+  {
+    "id": "econ-c",
+    "name": "Econ-C",
+    "group": "recessed",
+    "img": "econ-c",
+    "desc": "Завеса для скрытого размещения в подвесном потолке.",
+    "src": "econ-c",
+    "original": "http://stavoklima.ru/econ-c",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/econ-c-iii/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/Econ_C_III_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_ECON-C-III_EN.pdf"
+  },
+  {
+    "id": "econ-c-mini",
+    "name": "Econ-C Mini",
+    "group": "recessed",
+    "img": "ru-econ-c-mini",
+    "desc": "Компактная встраиваемая завеса для подвесного потолка.",
+    "src": "ru-econ-c-mini",
+    "original": "http://stavoklima.ru/econ-c-mini",
+    "official": "http://stavoklima.ru/econ-c-mini"
+  },
+  {
+    "id": "axi",
+    "name": "AXI",
+    "group": "industrial",
+    "img": "ru-axi",
+    "desc": "Промышленные завесы для складских и производственных проёмов.",
+    "src": "axi-sc",
+    "original": "http://stavoklima.ru/axi",
+    "official": "https://stavoklima.cz/products/air-curtains/industrial-curtains/axi-sc/?lang=en",
+    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/AXI_SC_2022_EN.pdf",
+    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_AXI-SC_EN.pdf"
+  },
+  {
+    "id": "nevada",
+    "name": "Nevada",
+    "group": "heating",
+    "img": "ru-nevada",
+    "desc": "Тепловентиляторы для воздушного отопления помещений.",
+    "src": "ru-nevada",
+    "original": "http://stavoklima.ru/nevada",
+    "official": "http://stavoklima.ru/nevada"
+  },
+  {
+    "id": "warmex",
+    "name": "Warmex",
+    "group": "heating",
+    "img": "ru-warmex",
+    "desc": "Тепловые вентиляторы и нагреватели из исходного каталога.",
+    "src": "ru-warmex",
+    "original": "http://stavoklima.ru/warmex",
+    "official": "http://stavoklima.ru/warmex"
+  },
+  {
+    "id": "maxheat",
+    "name": "MaxHeat",
+    "group": "heating",
+    "img": "ru-maxheat",
+    "desc": "Тепловые насосы из российского каталога STAVOKLIMA.",
+    "src": "ru-maxheat",
+    "original": "http://stavoklima.ru/maxheat",
+    "official": "http://stavoklima.ru/maxheat"
+  },
+  {
+    "id": "tekhnologicheskiye-konteynery",
+    "name": "Блок-боксы",
+    "group": "acoustic",
+    "img": "ru-tekhnologicheskiye-konteynery",
+    "desc": "Технологические контейнеры и звукоизоляционные решения.",
+    "src": "ru-tekhnologicheskiye-konteynery",
+    "original": "http://stavoklima.ru/tekhnologicheskiye-konteynery",
+    "official": "http://stavoklima.ru/tekhnologicheskiye-konteynery"
+  },
+  {
+    "id": "acoustic-louvres",
+    "name": "Акустические решётки",
+    "group": "acoustic",
+    "img": "ru-acoustic-louvres",
+    "desc": "Решётки для задач шумопоглощения и вентиляции.",
+    "src": "ru-acoustic-louvres",
+    "original": "http://stavoklima.ru/acoustic-louvres",
+    "official": "http://stavoklima.ru/acoustic-louvres"
+  },
+  {
+    "id": "acoustic-enclosures",
+    "name": "Антишумовые барьеры",
+    "group": "acoustic",
+    "img": "ru-acoustic-enclosures",
+    "desc": "Защитные акустические конструкции для оборудования.",
+    "src": "ru-acoustic-enclosures",
+    "original": "http://stavoklima.ru/acoustic-enclosures",
+    "official": "http://stavoklima.ru/acoustic-enclosures"
+  },
+  {
+    "id": "noise-silencers",
+    "name": "Шумоглушители",
+    "group": "acoustic",
+    "img": "ru-noise-silencers",
+    "desc": "Оборудование для снижения шума в инженерных системах.",
+    "src": "ru-noise-silencers",
+    "original": "http://stavoklima.ru/noise-silencers",
+    "official": "http://stavoklima.ru/noise-silencers"
+  },
+  {
+    "id": "zvukoizolyatsionnyye-steny",
+    "name": "Звукоизоляционные стены",
+    "group": "acoustic",
+    "img": "ru-zvukoizolyatsionnyye-steny",
+    "desc": "Стационарные и мобильные звукоизоляционные решения.",
+    "src": "ru-zvukoizolyatsionnyye-steny",
+    "original": "http://stavoklima.ru/zvukoizolyatsionnyye-steny",
+    "official": "http://stavoklima.ru/zvukoizolyatsionnyye-steny"
+  }
+]
