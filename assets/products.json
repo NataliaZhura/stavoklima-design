@@ -161,10 +161,10 @@
   },
   {
     "id": "li-tft",
-    "name": "Li TFT",
-    "group": "standard",
+    "name": "Li-DR",
+    "group": "design",
     "img": "ru-li-tft",
-    "desc": "Воздушная завеса с интегрированным медиаэкраном.",
+    "desc": "Воздушная завеса с TFT-панелями для динамической рекламы и информации.",
     "src": "ru-li-tft",
     "original": "http://stavoklima.ru/li-tft",
     "official": "http://stavoklima.ru/li-tft"
