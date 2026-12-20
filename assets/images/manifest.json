@@ -953,5 +953,26 @@
         "height": 720
       }
     ]
+  },
+  "project-li-carousel-v2": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "file": "project-li-carousel-v2-w480.jpg",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "file": "project-li-carousel-v2-w960.jpg",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "file": "project-li-carousel-v2.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    ]
   }
 }

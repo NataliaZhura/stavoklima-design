@@ -1,0 +1,13 @@
+{
+  "source": "Четыре фотографии предоставлены пользователем",
+  "desktopPhoto": 2,
+  "mobilePhoto": 4,
+  "slide": 3,
+  "intervalMs": 8500,
+  "desktopFiles": [
+    "assets/images/project-li-carousel-v2-w480.jpg",
+    "assets/images/project-li-carousel-v2-w960.jpg",
+    "assets/images/project-li-carousel-v2.jpg"
+  ],
+  "mobileFile": "assets/images/project-li-carousel-mobile-v2.jpg"
+}
