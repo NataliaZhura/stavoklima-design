@@ -12,3 +12,7 @@
 @media(max-width:639px){.hero-two[data-copy-position="right"] .architecture-copy{width:30%;top:43%}.hero-two[data-copy-position="right"] .architecture-copy h1{font-size:clamp(16px,4.6vw,19px);line-height:1.17}}
 
 .hero-two[data-copy-position="bottom-right"] .architecture-copy{top:auto;left:auto;right:0;bottom:150px;width:min(500px,42vw)}.architectural-stage .hero-slide img[src*="project-li-recessed"]{object-position:center top}@media(max-width:639px){.hero-two[data-copy-position="bottom-right"] .architecture-copy{top:auto;left:0;right:auto;bottom:220px;width:90%}}
+.hero-slide[data-project-model="Li OS / Li DP"]{background:#102564}
+.architectural-stage .hero-slide[data-project-model="Li OS / Li DP"] img{position:absolute;left:auto;right:0;width:58%;height:100%;object-fit:contain;object-position:right center}
+.hero-two[data-copy-position="recessed"] .architecture-copy{left:0;right:auto;top:35%;bottom:auto;width:min(500px,42vw)}
+@media(max-width:639px){.architectural-stage .hero-slide[data-project-model="Li OS / Li DP"] img{width:100%;object-fit:cover;object-position:center top}.hero-two[data-copy-position="recessed"] .architecture-copy{left:0;right:auto;top:auto;bottom:220px;width:90%}}
