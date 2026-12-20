@@ -7,9 +7,7 @@
     "desc": "Горизонтальная завеса с округлым корпусом для архитектурных входных групп.",
     "src": "nucleo",
     "original": "http://stavoklima.ru/nucleo-3000",
-    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/nucleo/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Nucleo_3000_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Nucleo_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/nucleo/?lang=en"
   },
   {
     "id": "li-carousel",
@@ -20,8 +18,6 @@
     "src": "li-carousel",
     "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
     "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2023/12/Li_Carousel_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li-2-Carousel_EN.pdf",
     "manufacturerGroup": "comfort",
     "catalogueGroup": "design"
   },
@@ -33,9 +29,7 @@
     "desc": "Вертикальная завеса с округлым корпусом и скрытым подключением коммуникаций.",
     "src": "tubex",
     "original": "http://stavoklima.ru/tubex",
-    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Tubex_TubexXL_An_2020.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Tubex-XL_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en"
   },
   {
     "id": "arcus",
@@ -45,9 +39,7 @@
     "desc": "Вертикальная завеса для автоматических и вращающихся дверей.",
     "src": "arcus",
     "original": "http://stavoklima.ru/arcus",
-    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Arcus_ArcusX_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Arcus_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en"
   },
   {
     "id": "compact-400",
@@ -57,9 +49,7 @@
     "desc": "Цилиндрическая завеса для установки с одной или двух сторон входа.",
     "src": "compact",
     "original": "http://stavoklima.ru/compact-400",
-    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/compact/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Compact_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Compact_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/compact/?lang=en"
   },
   {
     "id": "li",
@@ -79,9 +69,7 @@
     "desc": "Компактная горизонтальная завеса для коммерческих интерьеров.",
     "src": "li-light",
     "original": "http://stavoklima.ru/li-light",
-    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-light/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2023/12/Li_Light_facelift_An.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li_Light_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-light/?lang=en"
   },
   {
     "id": "easy",
@@ -91,9 +79,7 @@
     "desc": "Базовая серия для входов в небольшие коммерческие помещения.",
     "src": "easy",
     "original": "http://stavoklima.ru/easy",
-    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/EASY_A4_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_EASY_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en"
   },
   {
     "id": "li-mini",
@@ -154,8 +140,6 @@
     "src": "li-recessed",
     "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
     "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/Li_LiEC_2024_An-1.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li-III-OSDP_EN.pdf",
     "manufacturerGroup": "comfort",
     "catalogueGroup": "recessed"
   },
@@ -168,8 +152,6 @@
     "src": "li-recessed",
     "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
     "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/Li_LiEC_2024_An-1.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_Li-III-OSDP_EN.pdf",
     "manufacturerGroup": "comfort",
     "catalogueGroup": "recessed"
   },
@@ -181,9 +163,7 @@
     "desc": "Завеса для скрытого размещения в подвесном потолке.",
     "src": "econ-c",
     "original": "http://stavoklima.ru/econ-c",
-    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/econ-c-iii/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/01/Econ_C_III_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_ECON-C-III_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/econ-c-iii/?lang=en"
   },
   {
     "id": "econ-c-mini",
@@ -203,9 +183,7 @@
     "desc": "Промышленные завесы для складских и производственных проёмов.",
     "src": "axi-sc",
     "original": "http://stavoklima.ru/axi",
-    "official": "https://stavoklima.cz/products/air-curtains/industrial-curtains/axi-sc/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/AXI_SC_2022_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2023/12/MPN_AXI-SC_EN.pdf"
+    "official": "https://stavoklima.cz/products/air-curtains/industrial-curtains/axi-sc/?lang=en"
   },
   {
     "id": "warmex",
@@ -215,8 +193,7 @@
     "desc": "Водяной тепловентилятор для магазинов, производственных и складских помещений.",
     "src": "heat-warmex",
     "original": "https://stavoklima.cz/products/types-of-heating-units/warmex/?lang=en",
-    "official": "https://stavoklima.cz/products/types-of-heating-units/warmex/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2023/12/Warmex_III_EN.pdf"
+    "official": "https://stavoklima.cz/products/types-of-heating-units/warmex/?lang=en"
   },
   {
     "id": "multiflow",
@@ -226,9 +203,7 @@
     "desc": "Потолочный водяной тепловентилятор с распределением воздуха в шести направлениях.",
     "src": "heat-multiflow",
     "original": "https://stavoklima.cz/products/types-of-heating-units/multiflow/?lang=en",
-    "official": "https://stavoklima.cz/products/types-of-heating-units/multiflow/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Multiflow_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Multiflow_EN.pdf"
+    "official": "https://stavoklima.cz/products/types-of-heating-units/multiflow/?lang=en"
   },
   {
     "id": "nevada-iii",
@@ -238,9 +213,7 @@
     "desc": "Универсальный тепловентилятор с водяным или электрическим нагревом, для настенного и потолочного монтажа.",
     "src": "heat-nevada-iii",
     "original": "https://stavoklima.cz/products/types-of-heating-units/nevada-iii/?lang=en",
-    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-iii/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Nevada_W_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Nevada-III_EN.pdf"
+    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-iii/?lang=en"
   },
   {
     "id": "nevada-dx",
@@ -250,9 +223,7 @@
     "desc": "Агрегат для воздушного отопления и охлаждения с хладагентом R410A или R32.",
     "src": "heat-nevada-dx",
     "original": "https://stavoklima.cz/products/types-of-heating-units/nevada-dx/?lang=en",
-    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-dx/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/05/Nevada_DX_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2025/03/MPN_Nevada-III-DX_EN.pdf"
+    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-dx/?lang=en"
   },
   {
     "id": "nevada-jet",
@@ -262,9 +233,7 @@
     "desc": "Потолочный водяной тепловентилятор с направляемыми соплами для просторных и высоких помещений.",
     "src": "heat-nevada-jet",
     "original": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet/?lang=en",
-    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Nevada_JET_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Nevada-JET_EN.pdf"
+    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet/?lang=en"
   },
   {
     "id": "nevada-jet-hc",
@@ -274,9 +243,7 @@
     "desc": "Потолочный агрегат для водяного отопления и охлаждения больших помещений.",
     "src": "heat-nevada-jet-hc",
     "original": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hc/?lang=en",
-    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hc/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Nevada_JET_HC_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Nevada-JET-HC-HP_EN.pdf"
+    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hc/?lang=en"
   },
   {
     "id": "nevada-jet-hp",
@@ -286,9 +253,7 @@
     "desc": "Потолочный агрегат для отопления и охлаждения с хладагентом R410A.",
     "src": "heat-nevada-jet-hp",
     "original": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hp/?lang=en",
-    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hp/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/04/Nevada_JET_HP_En.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Nevada-JET-HC-HP_EN.pdf"
+    "official": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hp/?lang=en"
   },
   {
     "id": "tekhnologicheskiye-konteynery",
