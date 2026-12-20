@@ -288,5 +288,56 @@
     "file": "li-dp.jpg",
     "kind": "manufacturer-catalogue-illustration",
     "model": "DP"
+  },
+  {
+    "id": "heat-warmex",
+    "name": "Warmex",
+    "source": "https://stavoklima.cz/products/types-of-heating-units/warmex/?lang=en",
+    "image": "https://stavoklima.cz/wp-content/uploads/2026/06/warmex-III.jpg"
+  },
+  {
+    "id": "heat-multiflow",
+    "name": "Multiflow",
+    "source": "https://stavoklima.cz/products/types-of-heating-units/multiflow/?lang=en",
+    "image": "https://stavoklima.cz/wp-content/uploads/2023/08/obr.-22-1024x646.jpg"
+  },
+  {
+    "id": "heat-nevada-iii",
+    "name": "Nevada III",
+    "source": "https://stavoklima.cz/products/types-of-heating-units/nevada-iii/?lang=en",
+    "image": "https://stavoklima.cz/wp-content/uploads/2023/08/obr.-23-1024x646.jpg"
+  },
+  {
+    "id": "heat-nevada-dx",
+    "name": "Nevada DX",
+    "source": "https://stavoklima.cz/products/types-of-heating-units/nevada-dx/?lang=en",
+    "image": "https://stavoklima.cz/wp-content/uploads/2023/12/Nevada-DX-1024x647.jpg"
+  },
+  {
+    "id": "heat-nevada-jet",
+    "name": "Nevada JET",
+    "source": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet/?lang=en",
+    "image": "https://stavoklima.cz/wp-content/uploads/2023/08/obr.-24-1024x646.jpg"
+  },
+  {
+    "id": "heat-nevada-jet-hc",
+    "name": "Nevada JET HC",
+    "source": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hc/?lang=en",
+    "image": "https://stavoklima.cz/wp-content/uploads/2023/08/obr.-25-1024x646.jpg"
+  },
+  {
+    "id": "heat-nevada-jet-hp",
+    "name": "Nevada JET HP",
+    "source": "https://stavoklima.cz/products/types-of-heating-units/nevada-jet-hp/?lang=en",
+    "image": "https://stavoklima.cz/wp-content/uploads/2023/08/obr.-26-1024x646.jpg"
+  },
+  {
+    "id": "li-dr-supplier-video",
+    "source": "Видео предоставлено пользователем от поставщика",
+    "original": "spot_100_0.mp4",
+    "duration": 101.1,
+    "preview": "assets/video/li-dr-preview.mp4",
+    "full": "assets/video/li-dr-presentation.mp4",
+    "note": "Демонстрация возможностей TFT-экрана, рекламные и информационные примеры."
   }
 ]

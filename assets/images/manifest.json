@@ -825,5 +825,117 @@
     ],
     "width": 1500,
     "height": 1000
+  },
+  "heat-warmex": {
+    "width": 800,
+    "height": 450,
+    "variants": [
+      {
+        "file": "heat-warmex-w480.jpg",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "file": "heat-warmex.jpg",
+        "width": 800,
+        "height": 450
+      }
+    ]
+  },
+  "heat-multiflow": {
+    "width": 800,
+    "height": 504,
+    "variants": [
+      {
+        "file": "heat-multiflow-w480.jpg",
+        "width": 480,
+        "height": 302
+      },
+      {
+        "file": "heat-multiflow.jpg",
+        "width": 800,
+        "height": 504
+      }
+    ]
+  },
+  "heat-nevada-iii": {
+    "width": 800,
+    "height": 504,
+    "variants": [
+      {
+        "file": "heat-nevada-iii-w480.jpg",
+        "width": 480,
+        "height": 302
+      },
+      {
+        "file": "heat-nevada-iii.jpg",
+        "width": 800,
+        "height": 504
+      }
+    ]
+  },
+  "heat-nevada-dx": {
+    "width": 800,
+    "height": 506,
+    "variants": [
+      {
+        "file": "heat-nevada-dx-w480.jpg",
+        "width": 480,
+        "height": 304
+      },
+      {
+        "file": "heat-nevada-dx.jpg",
+        "width": 800,
+        "height": 506
+      }
+    ]
+  },
+  "heat-nevada-jet": {
+    "width": 800,
+    "height": 504,
+    "variants": [
+      {
+        "file": "heat-nevada-jet-w480.jpg",
+        "width": 480,
+        "height": 302
+      },
+      {
+        "file": "heat-nevada-jet.jpg",
+        "width": 800,
+        "height": 504
+      }
+    ]
+  },
+  "heat-nevada-jet-hc": {
+    "width": 800,
+    "height": 504,
+    "variants": [
+      {
+        "file": "heat-nevada-jet-hc-w480.jpg",
+        "width": 480,
+        "height": 302
+      },
+      {
+        "file": "heat-nevada-jet-hc.jpg",
+        "width": 800,
+        "height": 504
+      }
+    ]
+  },
+  "heat-nevada-jet-hp": {
+    "width": 800,
+    "height": 504,
+    "variants": [
+      {
+        "file": "heat-nevada-jet-hp-w480.jpg",
+        "width": 480,
+        "height": 302
+      },
+      {
+        "file": "heat-nevada-jet-hp.jpg",
+        "width": 800,
+        "height": 504
+      }
+    ]
   }
 }
