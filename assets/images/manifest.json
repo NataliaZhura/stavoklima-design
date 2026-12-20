@@ -995,5 +995,26 @@
         "height": 1000
       }
     ]
+  },
+  "project-li-recessed": {
+    "width": 1500,
+    "height": 2000,
+    "variants": [
+      {
+        "file": "project-li-recessed-w480.jpg",
+        "width": 480,
+        "height": 640
+      },
+      {
+        "file": "project-li-recessed-w800.jpg",
+        "width": 800,
+        "height": 1066
+      },
+      {
+        "file": "project-li-recessed.jpg",
+        "width": 1500,
+        "height": 2000
+      }
+    ]
   }
 }
