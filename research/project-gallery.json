@@ -1,0 +1,421 @@
+{
+  "nucleo-3000": [
+    {
+      "model": "nucleo-3000",
+      "url": "http://stavoklima.ru/thumb/2/tmKv-c_lUX3nqnfeQIeRZQ/580r450/d/4.jpg",
+      "source": "http://stavoklima.ru/nucleo-3000",
+      "index": 0,
+      "file": "assets/projects/nucleo-3000-0.jpg",
+      "ok": true,
+      "thumb": "assets/projects/nucleo-3000-0-thumb.jpg"
+    },
+    {
+      "model": "nucleo-3000",
+      "url": "http://stavoklima.ru/thumb/2/MmdGJXnszdt_WLrIfUkTsQ/300r/d/52.jpg",
+      "source": "http://stavoklima.ru/nucleo-3000",
+      "index": 1,
+      "file": "assets/projects/nucleo-3000-1.jpg",
+      "ok": true,
+      "thumb": "assets/projects/nucleo-3000-1-thumb.jpg"
+    },
+    {
+      "model": "nucleo-3000",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/dverni-clona-Nucleo-P1-1.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/nucleo/?lang=en",
+      "index": 4,
+      "file": "assets/projects/nucleo-3000-4.jpg",
+      "ok": true,
+      "thumb": "assets/projects/nucleo-3000-4-thumb.jpg"
+    }
+  ],
+  "li-carousel": [
+    {
+      "model": "li-carousel",
+      "url": "https://stavoklima.cz/wp-content/uploads/2024/01/Li2_carousel_02.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
+      "index": 7,
+      "file": "assets/projects/li-carousel-7.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-carousel-7-thumb.jpg"
+    },
+    {
+      "model": "li-carousel",
+      "url": "https://stavoklima.cz/wp-content/uploads/2024/01/011703o9.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
+      "index": 8,
+      "file": "assets/projects/li-carousel-8.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-carousel-8-thumb.jpg"
+    },
+    {
+      "model": "li-carousel",
+      "url": "https://stavoklima.cz/wp-content/uploads/2025/06/Li_carousel_shop.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
+      "index": 9,
+      "file": "assets/projects/li-carousel-9.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-carousel-9-thumb.jpg"
+    }
+  ],
+  "tubex": [
+    {
+      "model": "tubex",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/Tubex_2.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en",
+      "index": 11,
+      "file": "assets/projects/tubex-11.jpg",
+      "ok": true,
+      "thumb": "assets/projects/tubex-11-thumb.jpg"
+    },
+    {
+      "model": "tubex",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/Tubex-karusel.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en",
+      "index": 12,
+      "file": "assets/projects/tubex-12.jpg",
+      "ok": true,
+      "thumb": "assets/projects/tubex-12-thumb.jpg"
+    },
+    {
+      "model": "tubex",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/MG_4584.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en",
+      "index": 13,
+      "file": "assets/projects/tubex-13.jpg",
+      "ok": true,
+      "thumb": "assets/projects/tubex-13-thumb.jpg"
+    }
+  ],
+  "arcus": [
+    {
+      "model": "arcus",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/MG_4474.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en",
+      "index": 14,
+      "file": "assets/projects/arcus-14.jpg",
+      "ok": true,
+      "thumb": "assets/projects/arcus-14-thumb.jpg"
+    },
+    {
+      "model": "arcus",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/Arcus-Ikea-Zlicin.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en",
+      "index": 15,
+      "file": "assets/projects/arcus-15.jpg",
+      "ok": true,
+      "thumb": "assets/projects/arcus-15-thumb.jpg"
+    },
+    {
+      "model": "arcus",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/ArcusX-Mercedes-Praha-2.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en",
+      "index": 16,
+      "file": "assets/projects/arcus-16.jpg",
+      "ok": true,
+      "thumb": "assets/projects/arcus-16-thumb.jpg"
+    }
+  ],
+  "compact-400": [
+    {
+      "model": "compact-400",
+      "url": "http://stavoklima.ru/thumb/2/6k5ZtIWRCYF1fS7jVSTefA/620r/d/170.jpg",
+      "source": "http://stavoklima.ru/compact-400",
+      "index": 18,
+      "file": "assets/projects/compact-400-18.jpg",
+      "ok": true,
+      "thumb": "assets/projects/compact-400-18-thumb.jpg"
+    },
+    {
+      "model": "compact-400",
+      "url": "http://stavoklima.ru/thumb/2/hIwB8vB6bZqY7BNGpRHq1Q/300r/d/168.jpg",
+      "source": "http://stavoklima.ru/compact-400",
+      "index": 19,
+      "file": "assets/projects/compact-400-19.jpg",
+      "ok": true,
+      "thumb": "assets/projects/compact-400-19-thumb.jpg"
+    },
+    {
+      "model": "compact-400",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/MG_1853-F.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/design-curtains/compact/?lang=en",
+      "index": 22,
+      "file": "assets/projects/compact-400-22.jpg",
+      "ok": true,
+      "thumb": "assets/projects/compact-400-22-thumb.jpg"
+    }
+  ],
+  "li": [
+    {
+      "model": "li",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/Li-Elektroworld-4.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-air-curtain/?lang=en",
+      "index": 26,
+      "file": "assets/projects/li-26.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-26-thumb.jpg"
+    },
+    {
+      "model": "li",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_2183.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-air-curtain/?lang=en",
+      "index": 28,
+      "file": "assets/projects/li-28.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-28-thumb.jpg"
+    },
+    {
+      "model": "li",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/Li-CCC-2.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-air-curtain/?lang=en",
+      "index": 29,
+      "file": "assets/projects/li-29.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-29-thumb.jpg"
+    }
+  ],
+  "li-light": [
+    {
+      "model": "li-light",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_2215.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-light/?lang=en",
+      "index": 30,
+      "file": "assets/projects/li-light-30.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-light-30-thumb.jpg"
+    },
+    {
+      "model": "li-light",
+      "url": "https://stavoklima.cz/wp-content/uploads/2024/05/PHOTO-2024-02-06-21-22-11.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-light/?lang=en",
+      "index": 32,
+      "file": "assets/projects/li-light-32.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-light-32-thumb.jpg"
+    },
+    {
+      "model": "li-light",
+      "url": "https://stavoklima.cz/wp-content/uploads/2024/05/PHOTO-2024-02-06-21-22-10.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-light/?lang=en",
+      "index": 33,
+      "file": "assets/projects/li-light-33.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-light-33-thumb.jpg"
+    }
+  ],
+  "easy": [
+    {
+      "model": "easy",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/1623050425083.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en",
+      "index": 34,
+      "file": "assets/projects/easy-34.jpg",
+      "ok": true,
+      "thumb": "assets/projects/easy-34-thumb.jpg"
+    },
+    {
+      "model": "easy",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/Easy-Air-Curtain.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en",
+      "index": 35,
+      "file": "assets/projects/easy-35.jpg",
+      "ok": true,
+      "thumb": "assets/projects/easy-35-thumb.jpg"
+    },
+    {
+      "model": "easy",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/09/WhatsApp-Image-2023-02-01-at-12.33.15-PM-1.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en",
+      "index": 36,
+      "file": "assets/projects/easy-36.jpg",
+      "ok": true,
+      "thumb": "assets/projects/easy-36-thumb.jpg"
+    }
+  ],
+  "li-mini": [
+    {
+      "model": "li-mini",
+      "url": "http://stavoklima.ru/thumb/2/QVfsBUXD4w1GGsXwVx486g/580r450/d/img_0293.jpg",
+      "source": "http://stavoklima.ru/li-mini",
+      "index": 40,
+      "file": "assets/projects/li-mini-40.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-mini-40-thumb.jpg"
+    },
+    {
+      "model": "li-mini",
+      "url": "http://stavoklima.ru/thumb/2/YJaExF-e6DC7fts0gvvVNw/580r450/d/img_0291.jpg",
+      "source": "http://stavoklima.ru/li-mini",
+      "index": 41,
+      "file": "assets/projects/li-mini-41.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-mini-41-thumb.jpg"
+    }
+  ],
+  "li-ec": [
+    {
+      "model": "li-ec",
+      "url": "http://stavoklima.ru/thumb/2/38plISdptYG9mVUbvOFgcg/r/d/li3.jpg",
+      "source": "http://stavoklima.ru/li-ec",
+      "index": 42,
+      "file": "assets/projects/li-ec-42.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-ec-42-thumb.jpg"
+    },
+    {
+      "model": "li-ec",
+      "url": "http://stavoklima.ru/thumb/2/o8Tj53bigOwZcRsXQCx3ug/360r300/d/li1.jpg",
+      "source": "http://stavoklima.ru/li-ec",
+      "index": 43,
+      "file": "assets/projects/li-ec-43.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-ec-43-thumb.jpg"
+    },
+    {
+      "model": "li-ec",
+      "url": "http://stavoklima.ru/thumb/2/J99b-7KQXXfcC_0Ra1tq1A/r/d/li2.jpg",
+      "source": "http://stavoklima.ru/li-ec",
+      "index": 44,
+      "file": "assets/projects/li-ec-44.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-ec-44-thumb.jpg"
+    }
+  ],
+  "li-dualflow": [
+    {
+      "model": "li-dualflow",
+      "url": "http://stavoklima.ru/thumb/2/j7ptBbbKkl8srprGCJF6Lg/620r/d/3.jpg",
+      "source": "http://stavoklima.ru/li-dualflow",
+      "index": 50,
+      "file": "assets/projects/li-dualflow-50.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-dualflow-50-thumb.jpg"
+    }
+  ],
+  "li-tft": [
+    {
+      "model": "li-tft",
+      "url": "http://stavoklima.ru/thumb/2/ZaTYeby-y2bzPiBy2IgQ3g/180r160/d/22222.jpg",
+      "source": "http://stavoklima.ru/li-tft",
+      "index": 55,
+      "file": "assets/projects/li-tft-55.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-tft-55-thumb.jpg"
+    }
+  ],
+  "li-os": [
+    {
+      "model": "li-os",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/Image20.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+      "index": 56,
+      "file": "assets/projects/li-os-56.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-os-56-thumb.jpg"
+    },
+    {
+      "model": "li-os",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_1493.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+      "index": 57,
+      "file": "assets/projects/li-os-57.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-os-57-thumb.jpg"
+    },
+    {
+      "model": "li-os",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_1494.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+      "index": 58,
+      "file": "assets/projects/li-os-58.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-os-58-thumb.jpg"
+    }
+  ],
+  "li-dp": [
+    {
+      "model": "li-dp",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/Image20.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+      "index": 60,
+      "file": "assets/projects/li-dp-60.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-dp-60-thumb.jpg"
+    },
+    {
+      "model": "li-dp",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_1493.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+      "index": 61,
+      "file": "assets/projects/li-dp-61.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-dp-61-thumb.jpg"
+    },
+    {
+      "model": "li-dp",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_1494.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-suspended-ceiling/?lang=en",
+      "index": 62,
+      "file": "assets/projects/li-dp-62.jpg",
+      "ok": true,
+      "thumb": "assets/projects/li-dp-62-thumb.jpg"
+    }
+  ],
+  "econ-c": [
+    {
+      "model": "econ-c",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_2041.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/econ-c-iii/?lang=en",
+      "index": 64,
+      "file": "assets/projects/econ-c-64.jpg",
+      "ok": true,
+      "thumb": "assets/projects/econ-c-64-thumb.jpg"
+    },
+    {
+      "model": "econ-c",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/IMG_2042.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/econ-c-iii/?lang=en",
+      "index": 65,
+      "file": "assets/projects/econ-c-65.jpg",
+      "ok": true,
+      "thumb": "assets/projects/econ-c-65-thumb.jpg"
+    },
+    {
+      "model": "econ-c",
+      "url": "https://stavoklima.cz/wp-content/uploads/2023/08/PHOTO-2023-07-11-13-31-55.jpg",
+      "source": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/econ-c-iii/?lang=en",
+      "index": 67,
+      "file": "assets/projects/econ-c-67.jpg",
+      "ok": true,
+      "thumb": "assets/projects/econ-c-67-thumb.jpg"
+    }
+  ],
+  "axi": [
+    {
+      "model": "axi",
+      "url": "http://stavoklima.ru/thumb/2/Ppv_Iua8yrgY3fpJ6elOGw/300r/d/examples-of-the-industrial-curtains-187.jpg",
+      "source": "http://stavoklima.ru/axi",
+      "index": 70,
+      "file": "assets/projects/axi-70.jpg",
+      "ok": true,
+      "thumb": "assets/projects/axi-70-thumb.jpg"
+    },
+    {
+      "model": "axi",
+      "url": "http://stavoklima.ru/thumb/2/ZDHMjlfBcssGKVe9pzrGWA/300r/d/industrial-curtain-184.jpg",
+      "source": "http://stavoklima.ru/axi",
+      "index": 71,
+      "file": "assets/projects/axi-71.jpg",
+      "ok": true,
+      "thumb": "assets/projects/axi-71-thumb.jpg"
+    },
+    {
+      "model": "axi",
+      "url": "http://stavoklima.ru/thumb/2/J_HBM26Oi4HYpXZfVbf8JQ/360r300/d/axi_4.jpg",
+      "source": "http://stavoklima.ru/axi",
+      "index": 72,
+      "file": "assets/projects/axi-72.jpg",
+      "ok": true,
+      "thumb": "assets/projects/axi-72-thumb.jpg"
+    }
+  ]
+}

@@ -27,7 +27,7 @@
   },
   {
     "id": "tubex",
-    "name": "Tubex",
+    "name": "Tubex / Tubex XL",
     "group": "design",
     "img": "tubex",
     "desc": "Вертикальная завеса с округлым корпусом и скрытым подключением коммуникаций.",
@@ -39,7 +39,7 @@
   },
   {
     "id": "arcus",
-    "name": "Arcus",
+    "name": "Arcus / Arcus X",
     "group": "design",
     "img": "arcus",
     "desc": "Вертикальная завеса для автоматических и вращающихся дверей.",
@@ -60,30 +60,6 @@
     "official": "https://stavoklima.cz/products/air-curtains/design-curtains/compact/?lang=en",
     "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Compact_EN.pdf",
     "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Compact_EN.pdf"
-  },
-  {
-    "id": "arcus-x",
-    "name": "Arcus-X",
-    "group": "design",
-    "img": "ru-arcus-x",
-    "desc": "Дизайнерская завеса в пространстве современной входной группы.",
-    "src": "arcus",
-    "original": "http://stavoklima.ru/arcus-x",
-    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/arcus/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Arcus_ArcusX_EN.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Arcus_EN.pdf"
-  },
-  {
-    "id": "tubex-xl",
-    "name": "Tubex XL",
-    "group": "design",
-    "img": "ru-tubex-xl",
-    "desc": "Вертикальная модель семейства Tubex для более широких входов.",
-    "src": "tubex",
-    "original": "http://stavoklima.ru/tubex-xl",
-    "official": "https://stavoklima.cz/products/air-curtains/design-curtains/tubex/?lang=en",
-    "pdf": "https://stavoklima.cz/wp-content/uploads/2024/02/Tubex_TubexXL_An_2020.pdf",
-    "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Tubex-XL_EN.pdf"
   },
   {
     "id": "li",
