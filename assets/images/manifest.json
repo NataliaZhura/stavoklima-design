@@ -974,5 +974,26 @@
         "height": 720
       }
     ]
+  },
+  "arcus-revolving-user": {
+    "width": 1500,
+    "height": 1000,
+    "variants": [
+      {
+        "file": "arcus-revolving-user-w480.jpg",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "file": "arcus-revolving-user-w800.jpg",
+        "width": 800,
+        "height": 534
+      },
+      {
+        "file": "arcus-revolving-user.jpg",
+        "width": 1500,
+        "height": 1000
+      }
+    ]
   }
 }
