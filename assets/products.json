@@ -12,14 +12,14 @@
   {
     "id": "li-carousel",
     "name": "Li Carousel",
-    "group": "design",
+    "group": "revolving",
     "img": "li-carousel",
     "desc": "Специальная завеса для карусельных дверей с воздуховодом, адаптированным к радиусу двери.",
     "src": "li-carousel",
     "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
     "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-carousel/?lang=en",
     "manufacturerGroup": "comfort",
-    "catalogueGroup": "design"
+    "catalogueGroup": "revolving"
   },
   {
     "id": "tubex",
@@ -34,7 +34,7 @@
   {
     "id": "arcus",
     "name": "Arcus / Arcus X",
-    "group": "design",
+    "group": "revolving",
     "img": "arcus",
     "desc": "Вертикальная завеса для автоматических и вращающихся дверей.",
     "src": "arcus",
