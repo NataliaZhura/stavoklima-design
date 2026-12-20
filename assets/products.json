@@ -86,16 +86,6 @@
     "manual": "https://stavoklima.cz/wp-content/uploads/2024/02/MPN_Tubex-XL_EN.pdf"
   },
   {
-    "id": "magnum",
-    "name": "Magnum",
-    "group": "design",
-    "img": "ru-magnum",
-    "desc": "Дизайнерская серия из российского каталога STAVOKLIMA.",
-    "src": "ru-magnum",
-    "original": "http://stavoklima.ru/magnum",
-    "official": "http://stavoklima.ru/magnum"
-  },
-  {
     "id": "li",
     "name": "Li",
     "group": "standard",
