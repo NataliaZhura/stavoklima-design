@@ -1,43 +1,33 @@
 {
   "li-dx": {
-    "height": 576,
-    "width": 1024,
+    "width": 800,
+    "height": 450,
     "variants": [
       {
-        "height": 270,
+        "file": "li-dx-w480.jpg",
         "width": 480,
-        "file": "li-dx-w480.jpg"
+        "height": 270
       },
       {
-        "height": 450,
+        "file": "li-dx.jpg",
         "width": 800,
-        "file": "li-dx-w800.jpg"
-      },
-      {
-        "height": 576,
-        "width": 1024,
-        "file": "li-dx.jpg"
+        "height": 450
       }
     ]
   },
   "li-3": {
-    "height": 582,
-    "width": 1024,
+    "width": 800,
+    "height": 454,
     "variants": [
       {
-        "height": 273,
+        "file": "li-3-w480.jpg",
         "width": 480,
-        "file": "li-3-w480.jpg"
+        "height": 272
       },
       {
-        "height": 455,
+        "file": "li-3.jpg",
         "width": 800,
-        "file": "li-3-w800.jpg"
-      },
-      {
-        "height": 582,
-        "width": 1024,
-        "file": "li-3.jpg"
+        "height": 454
       }
     ]
   },
@@ -636,23 +626,18 @@
     ]
   },
   "li-combi": {
-    "height": 647,
-    "width": 1024,
+    "width": 800,
+    "height": 506,
     "variants": [
       {
-        "height": 303,
+        "file": "li-combi-w480.jpg",
         "width": 480,
-        "file": "li-combi-w480.jpg"
+        "height": 304
       },
       {
-        "height": 505,
+        "file": "li-combi.jpg",
         "width": 800,
-        "file": "li-combi-w800.jpg"
-      },
-      {
-        "height": 647,
-        "width": 1024,
-        "file": "li-combi.jpg"
+        "height": 506
       }
     ]
   },

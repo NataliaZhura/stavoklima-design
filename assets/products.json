@@ -52,6 +52,36 @@
     "official": "https://stavoklima.cz/products/air-curtains/design-curtains/compact/?lang=en"
   },
   {
+    "id": "li-3",
+    "name": "Li 3",
+    "group": "standard",
+    "img": "li-3",
+    "desc": "Воздушная завеса серии Li 3. Исполнение подбирается по условиям проекта.",
+    "src": "li-3",
+    "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-3-air-curtain/?lang=en",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-3-air-curtain/?lang=en"
+  },
+  {
+    "id": "li-combi",
+    "name": "Li Combi",
+    "group": "standard",
+    "img": "li-combi",
+    "desc": "Воздушная завеса серии Li Combi. Исполнение подбирается по условиям проекта.",
+    "src": "li-combi",
+    "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-combi/?lang=en",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-combi/?lang=en"
+  },
+  {
+    "id": "li-dx",
+    "name": "Li DX",
+    "group": "standard",
+    "img": "li-dx",
+    "desc": "Воздушная завеса серии Li DX. Исполнение подбирается по условиям проекта.",
+    "src": "li-dx",
+    "original": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-dx/?lang=en",
+    "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/li-dx/?lang=en"
+  },
+  {
     "id": "li",
     "name": "Li",
     "group": "standard",
