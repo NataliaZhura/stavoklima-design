@@ -112,6 +112,16 @@
     "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en"
   },
   {
+    "id": "li-dualflow",
+    "name": "Li Dualflow",
+    "group": "standard",
+    "img": "ru-li-dualflow",
+    "desc": "Завеса с двумя воздушными потоками. Доступность и исполнение уточняются по запросу.",
+    "src": "li-dualflow-current",
+    "original": "https://stavoklima.cz/produkty/vzduchove-clony/komfortni-clony/li-dualflow/",
+    "official": "https://stavoklima.cz/produkty/vzduchove-clony/komfortni-clony/li-dualflow/"
+  },
+  {
     "id": "li-silent",
     "name": "Li Silent",
     "group": "standard",
