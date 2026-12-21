@@ -112,26 +112,6 @@
     "official": "https://stavoklima.cz/products/air-curtains/comfort-air-curtains/easy/?lang=en"
   },
   {
-    "id": "li-mini",
-    "name": "Li Mini",
-    "group": "standard",
-    "img": "ru-li-mini",
-    "desc": "Завеса для настенного или потолочного монтажа над входом.",
-    "src": "ru-li-mini",
-    "original": "http://stavoklima.ru/li-mini",
-    "official": "http://stavoklima.ru/li-mini"
-  },
-  {
-    "id": "li-ec",
-    "name": "Li EC",
-    "group": "standard",
-    "img": "ru-li-ec",
-    "desc": "Серия Li с EC-вентиляторами из исходного российского каталога.",
-    "src": "ru-li-ec",
-    "original": "http://stavoklima.ru/li-ec",
-    "official": "http://stavoklima.ru/li-ec"
-  },
-  {
     "id": "li-silent",
     "name": "Li Silent",
     "group": "standard",
@@ -140,16 +120,6 @@
     "src": "ru-li-silent",
     "original": "http://stavoklima.ru/li-silent",
     "official": "http://stavoklima.ru/li-silent"
-  },
-  {
-    "id": "li-dualflow",
-    "name": "Li Dualflow",
-    "group": "standard",
-    "img": "ru-li-dualflow",
-    "desc": "Воздушная завеса с двумя отдельными потоками воздуха.",
-    "src": "ru-li-dualflow",
-    "original": "http://stavoklima.ru/li-dualflow",
-    "official": "http://stavoklima.ru/li-dualflow"
   },
   {
     "id": "li-tft",
